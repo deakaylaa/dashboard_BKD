@@ -1,0 +1,13 @@
+.env
+.env.*
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+*.xlsx
+*.xls
+*.csv
+*.sql
+*.db
+backend/tests/
